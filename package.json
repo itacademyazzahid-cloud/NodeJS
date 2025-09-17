@@ -1,0 +1,13 @@
+{
+  "name": "nprojects",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "hbs": "^4.0.1",
+    "nodemon": "^3.1.10"
+  }
+}
